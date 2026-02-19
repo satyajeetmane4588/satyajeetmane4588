@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Satyajeet Manish Mane 👋
 
-<!--
-**satyajeetmane4588/satyajeetmane4588** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Second Year Computer Engineering Student | PCCOER
 
-Here are some ideas to get you started:
+## 💻 Technical Skills
+- HTML, CSS, JavaScript (Basic)
+- C Programming
+- Java (Basic)
+- Currently learning Data Structures and Algorithms using C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- Enthusiastic and motivated Computer Engineering student
+- Strong teamwork and leadership abilities
+- Good communication and problem-solving skills
+- Interested in software development and continuous learning
+
+## 📌 Current Focus
+- Improving problem solving skills
+- Learning DSA in C++
+- Building real-world projects
+
+## 🔗 GitHub Profile
+https://github.com/satyajeetmane4588
+
